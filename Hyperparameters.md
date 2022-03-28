@@ -1,4 +1,4 @@
-[cleanrl](https://github.com/vwxyzjn/cleanrl/blob/master/cleanrl/ppo.
+[cleanrl](https://github.com/vwxyzjn/cleanrl/blob/master/cleanrl/ppo.py)
 - num_training_iterations is 48
 - max_rollout is 128.
 - the number of epochs is 4.
